@@ -1,0 +1,11 @@
+{
+  "name": "nous",
+  "private": true,
+  "type": "module",
+  "description": "Nous — petite app de couple. PWA sans build ni dépendance, données 100 % sur l’appareil.",
+  "scripts": {
+    "test": "node --test tests/",
+    "icons": "node scripts/build-icons.mjs",
+    "serve": "python3 -m http.server 8082"
+  }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nous</title>
+    <meta name="description" content="Nos petits mots, nos jours, nos envies." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f7efe3" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Nous" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/sw-register.js" defer></script>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="brand"><span class="brand-mascot sticker" id="brandMascot" aria-hidden="true"></span>Nous<span class="brand-dot">.</span></h1>
+      <button class="icon-btn" id="openSettings" type="button" aria-label="Réglages">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm7.4-2.5a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4L10.6 6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4L19.4 13Z"/></svg>
+      </button>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <nav class="tabbar" aria-label="Onglets">
+      <button type="button" data-tab="mots"><span aria-hidden="true">💌</span>Mots</button>
+      <button type="button" data-tab="voyage"><span aria-hidden="true">✈️</span>Voyage</button>
+      <button type="button" data-tab="envies"><span aria-hidden="true">🫙</span>Envies</button>
+      <button type="button" data-tab="moments"><span aria-hidden="true">✨</span>Moments</button>
+    </nav>
+
+    <dialog class="sheet" id="sheet">
+      <button class="sheet-close" type="button" aria-label="Fermer">✕</button>
+      <div class="sheet-body"></div>
+    </dialog>
+    <div class="install-hint" id="installHint" role="status" hidden>
+      <span id="installText"></span>
+      <button type="button" class="install-close" id="installClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>
